@@ -31,10 +31,11 @@ This project serves as an excellent resource for **Flutter beginners and UI/UX l
 <div align="left">
   <table>
     <tr>
-      <td><img src="assets/screenshots/screen1.jpg" alt="Drawer Example 1" width="250"/></td>
-      <td><img src="assets/screenshots/screen2.jpg" alt="Drawer Example 2" width="250"/></td>
-      <td><img src="assets/screenshots/screen3.jpg" alt="Drawer Example 3" width="250"/></td>
-    </tr>
+      <td><img src="screenshots/image3.jpg" alt="Test 1" width="250"/></td>
+      <td><img src="screenshots/image2.jpg" alt="Test 2" width="250"/></td>
+      <td><img src="screenshots/image4.jpg" alt="Test 3" width="250"/></td>
+      <td><img src="screenshots/image1.jpg" alt="Test 4" width="250"/></td>
+
   </table>
 </div>
 
@@ -42,8 +43,8 @@ This project serves as an excellent resource for **Flutter beginners and UI/UX l
 
 ## 🎥 Demo Video
 
-Watch the **Flutter Awesome Drawer** in action on **X (formerly Twitter):**  
-👉 [Watch the Demo Here](https://x.com/your_x_post_link)
+Watch the **Flutter Awesome Drawer** in action on **X:**  
+👉 [Watch the Demo Here](https://x.com/KishanP07684084/status/1935724515163849062)
 
 ---
 
@@ -65,3 +66,31 @@ Follow the steps below to get started with the project locally:
 ```bash
 git clone https://github.com/<your-username>/flutter-awesome-drawer.git
 cd flutter-awesome-drawer
+```
+
+### 2️⃣ Install dependencies
+```bash
+flutter pub get
+```
+
+### 3️⃣ Run the application
+```bash
+flutter run
+```
+
+
+🤝 Contributing
+
+Contributions are welcome!
+If you’d like to improve the design, add features, or fix bugs:
+
+Fork the repository
+
+Create your feature branch (git checkout -b feature/amazing-feature)
+
+Commit your changes (git commit -m 'Add some feature')
+
+Push to the branch (git push origin feature/amazing-feature)
+
+Open a Pull Request
+
