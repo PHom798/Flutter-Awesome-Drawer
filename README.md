@@ -1,2 +1,16 @@
-# Flutter-Awesome-Drawer
-The Flutter Awesome Drawer is a visually appealing and interactive drawer UI implementation in Flutter. This application serves as an excellent resource for beginners to practice and learn by doing, showcasing high-quality UI/UX design principles.
+# drawer
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
